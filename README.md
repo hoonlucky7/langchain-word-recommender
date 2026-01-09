@@ -61,3 +61,6 @@ curl -X POST "http://127.0.0.1:8000/recommend" \
   ]
 }
 ```
+
+## GitHub Repository
+[https://github.com/hoonlucky7/langchain-word-recommender](https://github.com/hoonlucky7/langchain-word-recommender)
